@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Unique Snake Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🐍 Circle Snake Game</h1>
+    <div class="controls">
+      <div id="scoreBoard">Score: <span id="score">0</span></div>
+      <label for="speedSelect">Speed:</label>
+      <select id="speedSelect">
+        <option value="200">🐢 Slow</option>
+        <option value="150" selected>🚶 Normal</option>
+        <option value="80">🏃 Fast</option>
+      </select>
+      <button id="restartBtn" onclick="restartGame()">🔁 Restart</button>
+    </div>
+    <canvas id="gameCanvas"></canvas>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
